@@ -1,10 +1,10 @@
-# gf180mcu FABulous FPGA
+# wafer.space FABulous FPGA (Run 1)
 
 Based on the [project template](https://github.com/wafer-space/gf180mcu-project-template) for wafer.space MPW runs using the gf180mcu PDK.
 
 <p align="center">
   <a href="img/chip_top_white.png">
-    <img src="img/chip_top_white.png" alt="chip layout" width=35%>
+    <img src="img/chip_top_white.png" alt="chip layout" width=45%>
   </a>
 </p>
 
