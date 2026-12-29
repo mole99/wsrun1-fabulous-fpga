@@ -8,6 +8,8 @@ Based on the [project template](https://github.com/wafer-space/gf180mcu-project-
   </a>
 </p>
 
+- [Micrograph](http://infosecdj.net/map/wafer-space/gf180mcu-ws1-mole/infosecdj_mz_nikpa40x/) © 2026 InfoSecDJ, CC BY-NC 4.0
+
 - [FABulous](https://github.com/FPGA-Research/FABulous) eFPGA
   - 48x I/Os
   - 480x LUT4 + FF
